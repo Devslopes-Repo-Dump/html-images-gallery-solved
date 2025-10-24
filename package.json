@@ -1,0 +1,22 @@
+{
+  "name": "html-image-gallery-solved",
+  "version": "1.0.0",
+  "description": "Relative paths building assignment.",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devslopes/html-images-gallery-solved.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/devslopes/html-images-gallery-solved/issues"
+  },
+  "homepage": "https://github.com/devslopes/html-images-gallery-solved#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.38.1",
+    "@types/node": "^20.8.3"
+  }
+}
